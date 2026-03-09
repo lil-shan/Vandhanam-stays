@@ -1,4 +1,5 @@
 import Image from "next/image"
+import { TermsDialog } from "./terms-dialog"
 
 export function Footer() {
   return (
@@ -20,8 +21,8 @@ export function Footer() {
             <p className="text-[#1a2e1a]/70 text-sm md:text-base uppercase tracking-wider">Vagamon, Kerala</p>
           </div>
 
-          {/* Right side: Contact and Links columns */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 md:gap-12">
+          {/* Right side: Contact, Terms, and Links columns */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12">
             {/* Contact column */}
             <div className="flex flex-col gap-3">
               <h3 className="text-[#1a2e1a] text-sm md:text-base uppercase tracking-wider font-semibold mb-1">
@@ -47,6 +48,45 @@ export function Footer() {
               >
                 Location
               </a>
+            </div>
+
+            {/* Terms column */}
+            <div className="flex flex-col gap-3">
+              <h3 className="text-[#1a2e1a] text-sm md:text-base uppercase tracking-wider font-semibold mb-1">
+                Terms
+              </h3>
+              <TermsDialog title="Terms and Conditions" triggerText="Terms and Conditions">
+                {`• All guests are required to provide valid proof of identity at the time of check-in.
+• Details of non-resident visitors should be informed at the property.
+• Non-resident guests are not allowed at the property after 10 PM.
+• Pets are not allowed in the resort.
+• Our property does not tolerate any use of drugs and narcotics in the property.
+• Any parties/functions or loud music is not permitted.
+• Outside food is not permitted in the resort.
+• The tariff is in Indian Rupees.`}
+              </TermsDialog>
+              <TermsDialog title="Cancellation Policy" triggerText="Cancellation Policy">
+                {`• No refund is provided for NO SHOW.
+• Bookings cancelled during 30 Days window will be fully refunded.
+• Bookings cancelled during 15 Days window will be charged 50% of the booking amount.
+• Bookings cancelled during 7 days window will be charged 100% of the booking amount.`}
+              </TermsDialog>
+              <TermsDialog title="Check-in & Check-out" triggerText="Check-in & Check-out">
+                {`Although we strive to accommodate early check-in whenever possible, your room availability depends on whether we have other guests already staying with us. Do let us know when you plan to arrive in advance.
+
+Check-in: After 1300 hrs IST
+Check-out: Before 1100 hrs IST`}
+              </TermsDialog>
+              <TermsDialog title="Child Policies" triggerText="Child Policy">
+                {`• Children of all ages are welcome. However, please remember that we have an infinity and plunge pools around so children must be supervised at all times.
+• Any child aged 10 years and above will be treated as an adult with charges as applicable.
+• Children below the age of 5 may stay free of charge.
+• It should be noted, we have just four extra beds on our property.`}
+              </TermsDialog>
+              <TermsDialog title="House Rules" triggerText="House Rules">
+                {`• Smoking is not permitted inside any of our rooms. You could, however, use the designated smoking area outdoors.
+• We love pets as much as you do but the property as a policy is not pet friendly so bringing your pet over is not an option.`}
+              </TermsDialog>
             </div>
 
             {/* Links column */}
