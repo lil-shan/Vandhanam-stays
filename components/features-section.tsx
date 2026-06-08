@@ -20,15 +20,15 @@ export function FeaturesSection() {
     image: "/IMG_20251007_180827206~2.jpg",
       alt: "Swimming pool with mountain backdrop",
     },
-    {
-      number: "03",
-      title: "Rooftop",
-      titleEmphasis: "terrace views",
-      description:
-        "Unwind on our scenic rooftop terrace, perfect for morning coffee or evening gatherings under the stars.",
-      image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/DSC00261.JPG-plOaschYH6SuLgH7faYU2eZ05sieQ1.jpeg",
-      alt: "Rooftop terrace at dusk",
-    },
+    // {
+    //   number: "03",
+    //   title: "Rooftop",
+    //   titleEmphasis: "terrace views",
+    //   description:
+    //     "Unwind on our scenic rooftop terrace, perfect for morning coffee or evening gatherings under the stars.",
+    //   image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/DSC00261.JPG-plOaschYH6SuLgH7faYU2eZ05sieQ1.jpeg",
+    //   alt: "Rooftop terrace at dusk",
+    // },
   ]
 
   return (

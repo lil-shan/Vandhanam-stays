@@ -57,11 +57,11 @@ export function VandhanamHero() {
       alt: "Interior hallway",
       caption: "INTERIORS",
     },
-    {
-      src: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/DSC00261.JPG-8sEhV0hHTGe1RbpEo8AtFHCYKa21Pr.jpeg",
-      alt: "Upper floor dining area",
-      caption: "DINING SPACE",
-    },
+    // {
+    //   src: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/DSC00261.JPG-8sEhV0hHTGe1RbpEo8AtFHCYKa21Pr.jpeg",
+    //   alt: "Upper floor dining area",
+    //   caption: "DINING SPACE",
+    // },
     {
       src: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/DSC00414.JPG-nRAbR3cxRPVa6zbkZdSq9I7KXwjTWX.jpeg",
       alt: "Swimming pool with mountain views",
